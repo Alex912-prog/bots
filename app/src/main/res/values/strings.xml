@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ARDEME AI Bot</string>
+    <string name="scope_notice">Custom lobby / vs-AI practice only. Not for ranked, classic, or matches with real opponents.</string>
+    <string name="btn_connect_shizuku">Connect Shizuku</string>
+    <string name="btn_start_capture">Start Screen Capture</string>
+    <string name="btn_start_bot">Start Bot Loop</string>
+    <string name="btn_stop_bot">Stop Everything</string>
+    <string name="status_shizuku_not_running">Shizuku is not running — open the Shizuku app first</string>
+    <string name="status_shizuku_no_permission">Shizuku permission not granted yet</string>
+    <string name="status_shizuku_ready">Shizuku connected and ready</string>
+    <string name="capture_notification_title">ARDEME AI Bot — reading screen</string>
+    <string name="bot_loop_notification_title">ARDEME AI Bot — running</string>
+</resources>
